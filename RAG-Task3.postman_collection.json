@@ -1,0 +1,128 @@
+{
+  "info": {
+    "_postman_id": "a6cbf0a8-4f45-4f03-9ad2-94b7f0cd3c3b",
+    "name": "RAG Task3 API",
+    "description": "Collection for rag.js endpoints.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Test",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/test",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "test"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Chef",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Give me a quick pasta recipe with ingredients\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/chef",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "chef"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Hello, who are you?\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/chat",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "chat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Store (Build Vector DB)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/store",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "store"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search RAG",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prompt\": \"Summarize my experience from the CV\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/search-rag",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "search-rag"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ]
+}

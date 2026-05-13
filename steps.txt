@@ -1,0 +1,19 @@
+steps of rag
+1- load document through loader
+    a. new PDFLoader(filepath)
+    b. await loader.load()
+2. convert documents into chunks
+    a. new Recusrivecharacterspiltter({chunkssize,chunksoverlap,separators})
+    b. await splitter.split(doc)
+3. store into vectors
+    a. new openaiembeddingmodels({model,apikey})
+    b. const store= await faisstore.fromdocument(chunks,embmodel)
+    c. await store.save('')
+
+//for search
+1. loaddata using fasstore.load('path')
+2. search 
+store.similartysearch(prompt,top)
+3- map insto string
+chunks.map((x)=>x.pagecontent).join(',')
+4- take cotext into userchat
